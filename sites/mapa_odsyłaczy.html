@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pl">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="author" content="Bartłomiej Kamisiński">
+        <title>Mapa odsyłaczy</title>
+
+        <link rel="stylesheet" href="../assets/css-main.css">
+        <link rel="stylesheet" href="../assets/css_pages.css">
+
+        <link rel="icon" type="image/x-icon" href="../img/icon.png">
+
+        <link rel="preconnect" href="https://googleapis.com">
+        <link rel="preconnect" href="https://gstatic.com" crossorigin>
+        <link href="https://googleapis.com/css2?family=Alata&family=Anybody:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <header>
+            <button popovertarget="panel" class="menu"><img src="../img/menu_header.png" alt="menu ikona" width="50px" height="50px"></button>
+            <h1>TSSI • <span>HTML & CSS</span></h1>
+        </header>
+        <nav id="panel" popover>
+            <button popovertarget="panel" popovertargetaction="hide" class="menu menu2"><img src="../img/menu_header_close.png" alt="menu ikona" width="25px" height="25px"></button>
+            <ul>
+                <li><a href="../sites/animacje.html" class="pierwszy">Animacje</a></li>
+                <li><a href="../sites/mapa_odsyłaczy.html">Mapa odsyłaczy</a></li>
+                <li><a href="../index.html" class="ostatni">Strona Główna</a></li>
+            </ul>
+        </nav>
+        <section>
+            <h2>Mapa odsyłaczy</h2>
+        </section>
+        <article>
+            <h2>Definicja:</h2>
+           <div class="spos">
+           <p>Mapa odsyłaczy pozwala nazamienienie 1 obrazka w zbiór klikalnych obszarów który kazdy z nich przenosi do innej podstrony.</p>
+           </div>
+           <h2>Jak zrobić?</h2>
+           <div class="spos">
+           <p>Do stworzenia mapy odsyłaczy jest potrzebne zdjęcie któremu nadamy atrybut usermap, potem w znaczniku map z atrybutem name dajemy taka sama wartość co  przy usermap. W map dajemy znaczniki area które są bezpośrednio odsyłaczami.</p>
+           </div>
+           <h2>Dokładniej o  &lt;area&gt;</h2>
+           <div class="spos1">
+            <b>W znaczniku area mamy 4 elementy:</b>
+            <p><b>shape -</b> który określa kształt obszaru (rect dla prostokąta, circle dla koła, poly dla wielokąta)</p>
+            <p><b>href -</b> adres URL strony na którą zostaniemy przeniesieni</p>
+            <p><b>alt -</b> zawiera tekst alternatywny, który opisuje dany obszar (ważne dla czytników ekranu)</p>
+            <p><b>coords -</b> podaje współrzędne punktów (w pikselach), które wyznaczają granice tego kształtu na obrazku</p>
+           </div>
+           <h2>Przykład:</h2>
+           <div class="spos2">
+             <code>
+                &lt;img src="kuchnia.jpg" alt="Wyposażenie kuchni" usemap="#kuchnia-map"&gt;<br>
+                    <br>
+                &lt;map name="kuchnia-map"&gt;<br>
+                    &lt;area shape="rect" coords="34,44,270,350" href="lodowki.html" alt="Lodówka"&gt;<br>
+                    &lt;area shape="circle" coords="400,200,50" href="ekspresy.html" alt="Ekspres"&gt;<br>
+                &lt;map&gt;<br>
+             </code>
+             <p>Ten kod sprawi że na stronie jest zdjęcie kuchni po kliknięciu lodówki przenosi nas na podstronę lodówki.html, a po kliknieciu ekspresu na podstronę ekspresy.html.</p>  
+           </div>
+        </article>   
+        <footer>
+            <div class="footerr">
+                <button><a href="../sites/wykaz_inf.html">Wykaz źródeł</a></button>
+            </div>
+            <div class="autor">
+                <h2>Bartłomiej<br>Kamisiński <span>1P</span></h2>
+            </div>
+        </footer>
+    </body>
+</html>

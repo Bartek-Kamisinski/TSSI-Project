@@ -1,0 +1,23 @@
+#wporwadzenie{
+    position:absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    border: 5px dashed #174E73;
+    border-radius: 10px;
+    width: 70%;
+    height: 40%
+    
+}
+#wp2{
+  position:absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);  
+}
+#wp2 h2{
+    margin-bottom: 10px;
+    padding-bottom: 5px;
+    border-bottom: 2px solid #F2C03B;
+}

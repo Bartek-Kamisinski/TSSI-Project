@@ -1,0 +1,218 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; 
+}
+body:has(nav:popover-open) {
+    overflow: hidden;
+}
+header{
+    background-color: #174E73;
+    color: whitesmoke;
+    width: 100%;
+    height: 120px;
+    display: flex; 
+    align-items: center;
+    gap: 40px;
+    z-index: 1;
+}
+h1{
+    font-family: "Anybody", sans-serif;
+    font-weight: 800; 
+    padding-bottom: 5px;
+}
+span{
+    font-weight: 500;
+    color:#f2c03b;
+}
+article{
+    font-family: "Alata", sans-serif;
+    font-weight: 400; 
+    background-color: #DFE5EB;
+    padding: 20px;
+    width: 100%; 
+    flex-grow: 1;
+    overflow-wrap: break-word;
+    word-break: break-word;
+}
+.menu{
+    background-color: transparent;
+    border: none;
+    margin-left: 10px;
+    background-size: cover;
+    background-position: center;
+    outline: none;
+    padding-left: 10px;
+    cursor: pointer;
+
+}
+nav{
+    width: 500px;
+    height: 100vh;
+    top: 0; 
+    left: 0;
+    margin: 0;
+    border: none;
+    background-color: #2377B0;
+    overflow-x: hidden;
+
+    box-shadow: 40px 0 25px rgba(0, 0, 0, 0.35);
+
+    transform: translateX(-100%);
+
+    
+    transition: 
+      transform 0.4s ease-in-out, 
+      overlay 0.4s allow-discrete, 
+      display 0.4s allow-discrete;
+}
+nav ul {
+  list-style: none;
+  padding: 0;
+}
+
+nav ul li a {
+  display: block;
+  padding: 14px 20px;
+  color: whitesmoke;
+  text-decoration: none;
+  font-size: 18px;
+  text-align: left;
+  margin-bottom: 8px;       
+  border-radius: 8px;        
+  border: none;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+  font-family: "Alata", sans-serif;
+  font-weight: 400; 
+}
+nav::backdrop {
+  background-color: rgba(0, 0, 0, 0);
+  backdrop-filter: blur(0px);
+  transition: 
+    background-color 0.4s ease-in-out,
+    backdrop-filter 0.4s ease-in-out,
+    overlay 0.4s allow-discrete, 
+    display 0.4s allow-discrete;
+}
+nav:popover-open::backdrop {
+  background-color: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(2px);
+}
+nav:popover-open {
+  transform: translateX(0);
+}
+@starting-style {
+    nav:popover-open {
+        transform: translateX(-100%);
+    }
+}
+footer{
+    background-color: #174E73;
+    color: whitesmoke;
+    width: 100%;
+    height: 120px;
+    font-family: "Anybody", sans-serif;
+    font-weight: 800;
+    overflow: hidden;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    padding: 40px;
+    justify-content: space-between;
+        
+}
+
+footer button {
+    background-color: transparent; 
+    border: 2px solid whitesmoke;
+    padding: 8px 16px;
+    cursor: pointer;
+    border-radius: 4px;
+    width:200%;
+    transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+footer button a{
+    text-decoration: none;
+     color: #f2c03b;
+}
+.footerr{
+    display: flex;
+    flex-direction: column;
+    gap: 10px; 
+}
+.menu2{
+    margin-top: 40px;
+    margin-left: 410px;
+    padding:20px;
+}
+.pierwszy{
+    margin-top: 30px;
+}
+.menu:hover{
+    opacity: 0.7;
+}
+a:hover{
+   background-color: rgba(255, 255, 255, 0.15);
+   transform: translateX(10px);     
+}
+footer button:hover {
+    background-color: white;
+    color: #174E73;
+    transform: scale(1.05);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+.ostatni{
+    position: absolute;
+    bottom:30px;
+}
+.ostatni:hover{
+    color:#f2c03b;
+}
+@media (min-width: 768px) and (max-width: 1024px) {
+    nav {
+        width: 400px;
+    }
+    .menu2 {
+        margin-left: 310px;
+    }
+}
+@media (max-width: 767px)  {
+    header {
+        height: 80px; 
+        gap: 20px;
+        padding: 0 15px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+    nav {
+        width: 100vw;
+    }
+
+    .menu2 {
+        margin-left: 0;
+        position: absolute;
+        top: -10px;
+        right: 20px;
+    }
+    .pierwszy{
+        margin-top: 140px;
+    }
+    footer {
+        height: auto;
+        flex-direction: column;
+        gap: 20px;
+        padding: 10px;
+        text-align: center;
+    }
+
+    footer button {
+        max-width: 100%;
+    }
+}

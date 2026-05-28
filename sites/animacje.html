@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pl">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="author" content="Bartłomiej Kamisiński">
+        <title>Animacje</title>
+
+        <link rel="stylesheet" href="../assets/css-main.css">
+        <link rel="stylesheet" href="../assets/css_pages.css">
+
+        <link rel="icon" type="image/x-icon" href="../img/icon.png">
+
+        <link rel="preconnect" href="https://googleapis.com">
+        <link rel="preconnect" href="https://gstatic.com" crossorigin>
+        <link href="https://googleapis.com/css2?family=Alata&family=Anybody:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <header>
+            <button popovertarget="panel" class="menu"><img src="../img/menu_header.png" alt="menu ikona" width="50px" height="50px"></button>
+            <h1>TSSI • <span>HTML & CSS</span></h1>
+        </header>
+        <nav id="panel" popover>
+            <button popovertarget="panel" popovertargetaction="hide" class="menu menu2"><img src="../img/menu_header_close.png" alt="menu ikona" width="25px" height="25px"></button>
+            <ul>
+                <li><a href="../sites/animacje.html" class="pierwszy">Animacje</a></li>
+                <li><a href="../sites/mapa_odsyłaczy.html">Mapa odsyłaczy</a></li>
+                <li><a href="../index.html" class="ostatni">Strona Główna</a></li>
+            </ul>
+        </nav>
+        <section>
+            <h2>Animacje</h2>
+        </section>
+        <article>
+           <h2>Definicja:</h2>
+           <div class="spos">
+           <p>Animacje w CSS pozwalaja bez użycia JavaScrypt-u w prosty i łatwy sposób płynnie zmieniać style i właściwości elementów (np: koloru, pozycji, rozmiaru) w określonym czasie na stronie internetowej.</p>
+           </div>
+           <h2>Najważniejsze pojęcia:</h2>
+           <div class="spos1">
+            <p><b>@keyframes -</b> to instrukcja która definuje kolejne etapy wykonywania się animacji czyli określa jak w poszczególnych momentach czasu ma wyglądać animacja.</p>
+            <p><b>animation-name -</b> określa nazwę animacji (potrzebne do keyframes)</p>
+            <p><b>animation-duration -</b> określa czas trwania animacji</p>
+            <p><b>animation-delay -</b> powoduje że animacja zaczyna się po upływie wzkazanego czasu</p>
+            <p><b>animation-iteration-count -</b> określa liczbę odtworzeń animacji (można podać liczbę lub napisać infinite)</p>
+            <p><b>animation-direction -</b> dzięki temu animacja może być odtwarzana do przodu, do tyłu lub w cyklach naprzemiennych (normal, reverse, alternate/alternate-reverse)</p>
+           </div>
+           <h2>Przykład kawałka kodu w CSS:</h2>
+           <div class="spos2">
+             <code>
+                div {<br>
+                    animation-name: animacja;<br>
+                    animation-duration: 5s;<br>
+                    animation-delay: 2s;<br>
+                    animation-iteration-count: infinite;<br>
+                    animation-direction: alternate;<br>
+                }<br>
+                @keyframes animacja {<br>
+                    0%   {background-color: red;}<br>
+                    25%  {background-color: yellow;}<br>
+                    50%  {background-color: blue;}<br>
+                    100% {background-color: green;}<br>
+                }
+             </code>
+             <p>Ta animacja pozwoli na płynną zmianę koloru tła div-a w nieskończoność. Zacznie się ona po 2s od tyłu a jedno jej przejście będzie trwało 3s </p>  
+           </div>
+           <h2>Najważniejsze pojęcia cz.2:</h2>
+           <div class="spos1">
+            <p><b>transform -</b> Pozwala modyfikować wygląd elementu: rotate (obrót), scale (skala), translate (przesunięcie) dodatkowo do scale i translate można dać przed X lub Y co oznacza oś na której ten wygląd jest modyfikowany.</p>
+            <p><b>transition -</b> Odpowiada za płynną zmianę właściwości CSS w określonym czasie.</p>
+           </div> 
+        </article>   
+        <footer>
+            <div class="footerr">
+                <button><a href="../sites/wykaz_inf.html">Wykaz źródeł</a></button>
+            </div>
+            <div class="autor">
+                <h2>Bartłomiej<br>Kamisiński <span>1P</span></h2>
+            </div>
+        </footer>
+    </body>
+</html>
